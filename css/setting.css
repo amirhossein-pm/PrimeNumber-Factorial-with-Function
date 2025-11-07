@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: sans-serif;
+  background: #493628;
+  height: 100vh;
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+}
+.frame {
+  width: 95%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 25px black;
+  font-size: 20px;
+  color: black;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.frame:hover {
+  transform: scale(95%);
+  box-shadow: 5px 5px 50px red;
+}
+.frame.prime {
+  background: #ab886d;
+}
+.frame.notPrime {
+  background: #e4e0e1;
+}
+.frame.factorial {
+  background: #d5451b;
+}
